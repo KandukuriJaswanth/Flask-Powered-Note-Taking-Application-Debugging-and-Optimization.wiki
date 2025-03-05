@@ -1,4 +1,4 @@
-Welcome to the Flask-Powered-Note-Taking-Application-Debugging-and-Optimization wiki!
+![](https://github.com/KandukuriJaswanth/Flask-Powered-Note-Taking-Application-Debugging-and-Optimization/blob/main/output-1%20%20(1).png)Welcome to the Flask-Powered-Note-Taking-Application-Debugging-and-Optimization wiki!
 
 # **Flask-Powered Note-Taking Application: Debugging and Optimization**
 Introduction
