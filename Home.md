@@ -1,6 +1,5 @@
 ![](https://github.com/KandukuriJaswanth/Flask-Powered-Note-Taking-Application-Debugging-and-Optimization/blob/main/output-1%20%20(1).png)Welcome to the Flask-Powered-Note-Taking-Application-Debugging-and-Optimization wiki!
-https://github.com/KandukuriJaswanth/Flask-Powered-Note-Taking-Application-Debugging-and-Optimization/blob/main/output-1%20%20(2).png
-
+![](https://github.com/KandukuriJaswanth/Flask-Powered-Note-Taking-Application-Debugging-and-Optimization/blob/main/output-1%20%20(2).png)
 # **Flask-Powered Note-Taking Application: Debugging and Optimization**
 Introduction
 The Flask-Based Note-Taking Application is a web-based solution developed using the Flask framework in Python, designed to enable users to seamlessly add, store, and display notes through an intuitive interface. During development, several functional and logical issues were identified and systematically addressed to enhance the application's performance and usability.
